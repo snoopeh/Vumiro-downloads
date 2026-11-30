@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "version": "1.24.0",
+  "releaseTag": "client-v1.24.0",
+  "platforms": [
+    "windows-x64"
+  ],
+  "buildSourceRevision": "63f963d468110979bdedcecb1db43eb0ca0a7ec5",
+  "publisherSignature": "RSA-PSS-SHA256 signed updater metadata",
+  "windowsAuthenticode": "unsigned",
+  "rootVersion": 1,
+  "releaseSequence": 15,
+  "securityVersion": 1,
+  "metadataExpiresAt": "2026-12-07T04:41:58.000Z",
+  "artifacts": [
+    {
+      "name": "Vumiro-win-x64.zip",
+      "bytes": 12070258,
+      "sha256": "ff55ad7bfa835faf6f90e475a9ed94e596d15c7b876bb1374befd4c42e9a1d1e"
+    },
+    {
+      "name": "Vumiro-win-x64-v2.zip",
+      "bytes": 12188998,
+      "sha256": "d233e268c080ccb3d3a162022a5d0d5a32baad1093a359a37226ac58bb1f6917"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 175,
+      "sha256": "64be9f30f2032d98a9b1554120a8eff53e168d7a673f232a2aa3f602307367a6"
+    },
+    {
+      "name": "Vumiro-update-root-chain-v1.bin",
+      "bytes": 1365,
+      "sha256": "722e5d63a26689a972c6eb26250ebe98e6428e4289e155c71b80155edee22e0b"
+    },
+    {
+      "name": "Vumiro-update-win-x64-v1.bin",
+      "bytes": 1994,
+      "sha256": "f4f927f755a664239216dfb52f480716964f4ec90bbcb966bb5c1d81daaa3c77"
+    }
+  ]
+}
