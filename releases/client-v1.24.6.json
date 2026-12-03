@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "tag": "client-v1.24.6",
+  "version": "1.24.6",
+  "repository": "snoopeh/Vumiro-downloads",
+  "assets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 460,
+      "sha256": "6b82c231e85f3131ab910d69c5a44144d38a2001d11984a8e102d21b88a68473"
+    },
+    {
+      "name": "SHA256SUMS-linux.txt",
+      "size": 266,
+      "sha256": "30b7d27ca7c5d2eac74e1f0c44a9ae2e8bbfabf7104aff68c581c4bf3608011b"
+    },
+    {
+      "name": "Vumiro-win-x64.zip",
+      "size": 12219801,
+      "sha256": "54edf8b7072befcb2ad0c4ef63cc1cf4ae14f54ddef4d25c860489f733d22ec3"
+    },
+    {
+      "name": "Vumiro-win-x64-v2.zip",
+      "size": 12351895,
+      "sha256": "0e0ee575b47d56eb3a5df0a424ef774e2238c821ba07e385be10c99301dff495"
+    },
+    {
+      "name": "Vumiro-Setup-win-x64.exe",
+      "size": 8520189,
+      "sha256": "ae1dac82a32d25fe243f70d31477b50a482cf8dc37938ae7d8e85507537553c1"
+    },
+    {
+      "name": "Vumiro-linux-x64.AppImage",
+      "size": 128713252,
+      "sha256": "28e72acad7e8df9c5888a16ee40e8c711d45e70b35f626b0e84d8d014c54fe4b"
+    },
+    {
+      "name": "Vumiro-linux-x64.deb",
+      "size": 103199316,
+      "sha256": "765ba18543e8e313ce7d0c536a0455c6af2626ce0a99dac8453749db5e6aa20a"
+    },
+    {
+      "name": "Vumiro-linux-x64.rpm",
+      "size": 92207617,
+      "sha256": "3bac3525f185025228ee0e65cf219e7f939ac01230e13d9a22946d9cd76b800f"
+    },
+    {
+      "name": "Vumiro-update-root-chain-v1.bin",
+      "size": 1365,
+      "sha256": "722e5d63a26689a972c6eb26250ebe98e6428e4289e155c71b80155edee22e0b"
+    },
+    {
+      "name": "Vumiro-update-win-x64-v1.bin",
+      "size": 1994,
+      "sha256": "fc5d4332be2a11514a479026a258a057aadfd8defbb27f3423cebad7ac7d4e79"
+    },
+    {
+      "name": "Vumiro-Setup-1.24.6-win-x64.exe",
+      "size": 8520189,
+      "sha256": "ae1dac82a32d25fe243f70d31477b50a482cf8dc37938ae7d8e85507537553c1"
+    },
+    {
+      "name": "Vumiro-1.24.6-win-x64.msix",
+      "size": 8337749,
+      "sha256": "e4f0cf4b92fb00ef730b7fe125445aeb3730cd2c344b88dbc2661cdd7572e758"
+    }
+  ]
+}
